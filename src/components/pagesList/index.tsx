@@ -1,5 +1,5 @@
-import { useEffect, useState, MouseEventHandler } from "react";
-import { Page } from "../../utils/settings";
+import { useEffect, useState, type MouseEventHandler } from "react";
+import type { Page } from "../../utils/settings";
 import Button from "../button";
 import PageContextMenu from "../pageContextMenu";
 import CollapseArrow from "../icons/CollapseArrow";

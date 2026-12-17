@@ -17,7 +17,7 @@ import Pause from "../icons/Pause";
 import Play from "../icons/Play";
 import Search from "../icons/Search";
 import SortHeadersDropdown from "../sortHeadersDropdown";
-import { HeaderSetting } from "../../utils/settings";
+import type { HeaderSetting } from "../../utils/settings";
 
 const PageTitle = () => {
   const { pages, currentPage } = useSettingsState();

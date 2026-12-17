@@ -21,6 +21,14 @@ future reader, don't write it. This applies doubly here since the code is
 public: comments referencing "the fix", an issue number, or "what we just
 changed" rot the moment the PR merges.
 
+## TypeScript config
+
+`tsconfig.json` extends wxt's generated `.wxt/tsconfig.json`, which enables
+`verbatimModuleSyntax`: type-only imports must use `import type` / inline
+`type`, or the wxt build fails with `MISSING_EXPORT`. That base also enables
+`noUncheckedIndexedAccess`; it is turned off locally because the codebase
+(mostly tests) predates it - enabling it is ~185 index-access fixes.
+
 ## Architecture orientation
 
 - `src/background/background.ts` — the MV3 service worker. It can be

@@ -2,14 +2,14 @@ import React, {
   createContext,
   useContext,
   useMemo,
-  ReactNode,
+  type ReactNode,
 } from "react";
 import useFlexHeaderSettings, {
-  HeaderFilter,
-  HeaderSetting,
-  Page,
+  type HeaderFilter,
+  type HeaderSetting,
+  type Page,
 } from "../utils/settings";
-import { AppError, ErrorCategory } from "../utils/storage/errors";
+import type { AppError, ErrorCategory } from "../utils/storage/errors";
 import type { FontSizePreference } from "../utils/fontSize";
 
 type SettingsStateContextValue = {

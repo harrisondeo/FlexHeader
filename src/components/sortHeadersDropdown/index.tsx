@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from "react";
-import { HeaderSetting } from "../../utils/settings";
+import type { HeaderSetting } from "../../utils/settings";
 import Button from "../button";
 import Sort from "../icons/Sort";
 import { cx } from "../../utils/cx";

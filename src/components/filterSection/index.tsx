@@ -1,4 +1,4 @@
-import { HeaderFilter } from "../../utils/settings";
+import type { HeaderFilter } from "../../utils/settings";
 import FilterRow from "../filterRow";
 import Info from "../icons/Info";
 import "./index.css";
