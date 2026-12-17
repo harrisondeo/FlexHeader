@@ -4,11 +4,11 @@
   "private": true,
   "dependencies": {
     "@hello-pangea/dnd": "^18.0.1",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "react-error-boundary": "^6.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-error-boundary": "^6.1.7",
     "webextension-polyfill": "^0.12.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "scripts": {
     "postinstall": "wxt prepare",
@@ -41,19 +41,26 @@
     ]
   },
   "devDependencies": {
-    "@playwright/test": "^1.62.0",
-    "@testing-library/jest-dom": "^6.10.0",
-    "@testing-library/react": "^16.3.2",
-    "@testing-library/user-event": "^14.6.1",
-    "@types/chrome": "^0.2.2",
-    "@types/node": "^26.1.2",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "@types/webextension-polyfill": "^0.12.5",
-    "@vitejs/plugin-react": "^6.0.4",
-    "jsdom": "^29.1.1",
+    "@playwright/test": "^1.66.0",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/webextension-polyfill": "^0.12.6",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.10",
-    "wxt": "^0.20.27"
+    "vitest": "^5.1.2",
+    "wxt": "^0.20"
+  },
+  "overrides": {
+    "adm-zip": "^0.6.1",
+    "esbuild": "^0.28.2",
+    "shell-quote": "^1.12.0",
+    "tmp": "^0.2.7",
+    "uuid": "^11.1.1"
   }
 }
