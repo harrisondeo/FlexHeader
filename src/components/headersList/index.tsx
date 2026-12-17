@@ -1,5 +1,5 @@
 import { DragDropContext, Droppable, Draggable, type DropResult } from "@hello-pangea/dnd";
-import { HeaderSetting } from "../../utils/settings";
+import type { HeaderSetting } from "../../utils/settings";
 import HeaderRow from "../headerRow";
 import "./index.css";
 import {

@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { ISSUES_URL } from "../../constants";
-import { AppError, formatErrorReport } from "../../utils/storage/errors";
+import { type AppError, formatErrorReport } from "../../utils/storage/errors";
 import AlertTriangle from "../icons/AlertTriangle";
 import "./index.css";
 

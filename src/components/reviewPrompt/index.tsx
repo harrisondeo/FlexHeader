@@ -1,7 +1,7 @@
 import Button from "../button";
 import { REVIEW_PROMPT_KEY, REVIEWS_URL } from "../../constants";
 import browser from "webextension-polyfill";
-import { ReviewPromptData } from "../../utils/hooks/useReviewPrompt";
+import type { ReviewPromptData } from "../../utils/hooks/useReviewPrompt";
 import "./index.css";
 
 interface ReviewPromptProps {

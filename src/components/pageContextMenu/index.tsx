@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { Page } from "../../utils/settings";
+import type { Page } from "../../utils/settings";
 import "./index.css";
 import { useSettingsActions } from "../../context/settingsContext";
 import Power from "../icons/Power";

@@ -1,4 +1,4 @@
-import { Page } from "../../utils/settings";
+import type { Page } from "../../utils/settings";
 import { useState, useRef, useEffect } from "react";
 import { openOptionsPageAndClosePopup } from "../../utils/browserContext";
 import "./index.css";

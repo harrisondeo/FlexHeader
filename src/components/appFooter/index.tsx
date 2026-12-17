@@ -1,6 +1,6 @@
 import Button from "../button";
 import "./index.css";
-import {
+import type {
   HeaderFilter,
   HeaderSetting,
 } from "../../utils/settings";

@@ -1,7 +1,7 @@
 import { useId, useMemo, useRef, useState } from "react";
 import type * as React from "react";
 import type { DraggableProvidedDragHandleProps } from "@hello-pangea/dnd";
-import { HeaderSetting } from "../../utils/settings";
+import type { HeaderSetting } from "../../utils/settings";
 import { POPULAR_HEADER_NAMES } from "../../constants";
 import { cx } from "../../utils/cx";
 import Button from "../button";

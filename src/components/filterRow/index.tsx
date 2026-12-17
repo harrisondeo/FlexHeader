@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FilterMode, FilterType, HeaderFilter } from "../../utils/settings";
+import type { FilterMode, FilterType, HeaderFilter } from "../../utils/settings";
 import Button from "../button";
 import "./index.css";
 import Basket from "../icons/Basket";

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import Button from "../button";
 import "./index.css";
-import { Page } from "../../utils/settings";
+import type { Page } from "../../utils/settings";
 import Divider from "../divider";
 import { downloadJSONFile } from "../../utils/io/download";
 import { useAlert } from "../../context/alertContext";

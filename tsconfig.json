@@ -9,6 +9,7 @@
     "allowJs": true,
     "allowSyntheticDefaultImports": true,
     "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": false,
     "isolatedModules": true,
     "jsx": "react-jsx",
     "types": ["vitest/globals"]
